@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header>
+            <h1>Tugas <span class="text-gradient">Harian</span></h1>
+            <p class="subtitle">Tetap produktif dan terorganisir.</p>
+        </header>
+
+        <section class="input-section">
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="Apa yang ingin dikerjakan hari ini?" autocomplete="off">
+                <button id="addBtn">
+                    <i class="fas fa-plus"></i>
+                    <span>Tambah</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="list-section">
+            <div class="list-header">
+                <span id="taskCount">0 Tugas</span>
+                <button id="clearAll" class="text-btn">Hapus Semua</button>
+            </div>
+            <ul id="taskList">
+                <!-- Tugas akan muncul di sini -->
+            </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
